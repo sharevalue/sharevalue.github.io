@@ -123,6 +123,12 @@ export default defineConfig({
   ssgOptions: {
     script: 'async',
     formatting: 'minify',
+    includedRoutes: (paths: string[]) => {
+      const routes = paths.filter(
+        (i) => !i.includes(':') && !i.includes('*')
+    )
+    return [...new Set([...routes, '/en/'])]
+   },
   },
   // https://github.com/vitest-dev/vitest
   test: {

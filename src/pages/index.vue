@@ -64,7 +64,7 @@ useHead({
     {
       rel: 'alternate',
       hreflang: 'en',
-      href: 'https://www.sharevaluecorp.com/en/'
+      href: 'https://www.sharevaluecorp.com/en'
     },
     {
       rel: 'alternate',

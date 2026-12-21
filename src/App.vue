@@ -3,7 +3,19 @@
 // you can use this to manipulate the document head in any components,
 // they will be rendered correctly in the html results with vite-ssg
 
+const route = useRoute()
+
+const pageLang = computed(() =>
+  route.path === '/en' || route.path.startsWith('/en/')
+    ? 'en'
+    : 'ko'
+)
+
 useHead({
+  htmlAttrs: {
+    lang: pageLang,
+  },
+
   script: [
     {
       type: 'text/javascript',

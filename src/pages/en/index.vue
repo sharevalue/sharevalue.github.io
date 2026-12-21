@@ -17,7 +17,7 @@ useHead({
     },
     {
       property: 'og:url',
-      content: 'https://www.sharevaluecorp.com/en/'
+      content: 'https://www.sharevaluecorp.com/en'
     },
     {
       property: 'og:image',
@@ -45,7 +45,7 @@ useHead({
     },
     {
       name: 'twitter:url',
-      content: 'https://www.sharevaluecorp.com/en/'
+      content: 'https://www.sharevaluecorp.com/en'
     },
     {
       name: 'twitter:image',
@@ -60,7 +60,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/'
+      href: 'https://www.sharevaluecorp.com/en'
     },
     {
       rel: 'alternate',
@@ -70,7 +70,7 @@ useHead({
     {
       rel: 'alternate',
       hreflang: 'en',
-      href: 'https://www.sharevaluecorp.com/en/'
+      href: 'https://www.sharevaluecorp.com/en'
     },
     {
       rel: 'alternate',
