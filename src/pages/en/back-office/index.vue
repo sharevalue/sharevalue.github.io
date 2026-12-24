@@ -1,18 +1,26 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
+const pageTitle = 'Travel Agency ERP & Back Office Automation | ShareValue'
+
+const pageDescription = 'An integrated travel agency ERP and back-office platform for customer management, bookings, sales, inventory, suppliers, charter and group flights, payments, and BSP settlement, with workflow automation and expansion into AI-powered operations.'
+
+const schema = pageSchema('back-office', 'en', pageDescription)
+
 useHead({
-  title: 'Back Office | Travel Operations Management Platform | ShareValue',
+  script: [schema.script],
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: 'Manage reservations, customers, travel inventory, suppliers, payments and settlement in one back-office platform. ShareValue helps travel businesses streamline operations and expand into AI-powered automation.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: 'Back Office | Travel Operations Management Platform | ShareValue'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -28,7 +36,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: 'Manage reservations, customers, travel inventory, suppliers, payments and settlement in one integrated back-office platform.'
+      content: pageDescription
     },
     {
       property: 'og:site_name',
@@ -44,7 +52,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: 'Back Office | Travel Operations Management Platform | ShareValue'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -56,14 +64,14 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: 'Manage reservations, customers, travel inventory, suppliers, payments and settlement in one integrated back-office platform.'
+      content: pageDescription
     }
   ],
 
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/back-office'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -108,7 +116,7 @@ const backOfficeSpecList: Array<IProductSpec> = [
     title: 'Travel Products & Inventory',
     specList: [
       'Golf · Hotels · Tours',
-      'Inventory & Suppliers',
+      'Inventory & Supplier Management',
       'Tailor-Made Travel',
       'Itineraries & Invoices',
     ],
@@ -161,23 +169,21 @@ const backOfficeSpecList: Array<IProductSpec> = [
       'Kakao & Email',
       'External Systems & APIs',
       'ERP & Accounting',
-      'Automation & AI',
+      'Workflow Automation & AI',
     ],
   },
 ];
 </script>
 
 <template>
- <!-- ONLY VISIBLE ABOVE 768px-->
-<div class="section-1 use-full-bg-image hidden md:block">
+<div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
+    <h1 class="title">
+      <span class="block">Travel Agency</span>
+      <span class="block">ERP &amp; Back Office</span>
+    </h1>
 
-    <div class="title">
-      <div>One Platform for</div>
-      <div>Travel Operations</div>
-    </div>
-
-    <div class="description">
+    <div class="description hidden md:block">
       <div>
         Bookings · Customers · Products · Suppliers · Payments · Settlement
       </div>
@@ -185,33 +191,20 @@ const backOfficeSpecList: Array<IProductSpec> = [
         Manage your entire travel operation in one platform.
       </div>
     </div>
-
-  </div>
-</div>
-  <!-- ONLY VISIBLE UNDER 768px-->
-<div class="mobile-section-1 use-full-bg-image md:hidden">
-  <div class="px-5 default-container">
-
-    <div class="title">
-      <div>One Platform for</div>
-      <div>Travel Operations</div>
-    </div>
-
-    <div class="description">
+    <div class="description md:hidden">
       <div>Bookings · Customers · Products · Suppliers</div>
       <div>Payments · Settlement</div>
     </div>
-
   </div>
 </div>
   <!-- Section 2 -->
 <div class="py-11 bg-secondary-500 c-white md:py-8 section-2">
   <div class="px-5 text-center md:px-25 lg:px-15 default-container">
-    <div class="title">
+    <h2 class="title">
       <span class="inline-block">
         Anytime, Anywhere&nbsp;&nbsp;·&nbsp;&nbsp;Easy for Everyone&nbsp;&nbsp;·&nbsp;&nbsp;Automate Repetitive Tasks&nbsp;&nbsp;·&nbsp;&nbsp;See Your Business at a Glance
       </span>
-    </div>
+    </h2>
   </div>
 </div>
   <div class="bg-white py-16.5 md:px-10 lg:px-5 lg:py-37.5">
@@ -280,7 +273,7 @@ const backOfficeSpecList: Array<IProductSpec> = [
 Section 4: Price Table 숨김 끝 --> 
   <div class="back-office-faq">
     <div class="default-container">
-      <div class="support-title mb-8 md:mb-17.5">Frequently Asked Questions</div>
+      <h2 class="support-title mb-8 md:mb-17.5">Frequently Asked Questions</h2>
       <Faq faq-type="SBM"/>
     </div>
   </div>
@@ -289,8 +282,7 @@ Section 4: Price Table 숨김 끝 -->
 
 <style scoped>
 
-.section-1,
-.mobile-section-1 {
+.section-1 {
   @apply c-white;
 
   background-color: #154999;
@@ -303,8 +295,7 @@ Section 4: Price Table 숨김 끝 -->
   background-image: url(/image/common/backoffice.webp);
 }
 
-.section-1 .title,
-.mobile-section-1 .title {
+.section-1 .title {
   font-family: Raleway;
   position: absolute;
   font-weight: 800;
@@ -315,8 +306,7 @@ Section 4: Price Table 숨김 끝 -->
   -o-animation: fadein 1s; /* Opera */
 }
 
-.section-1 .description,
-.mobile-section-1 .description {
+.section-1 .description {
   position: absolute;
   letter-spacing: -0.45px;
   text-align: left;
@@ -326,25 +316,16 @@ Section 4: Price Table 숨김 끝 -->
   -webkit-animation: fadein 2.5s; /* Safari and Chrome */
   -o-animation: fadein 2.5s; /* Opera */
 }
-.mobile-section-1 .title,
-.mobile-section-1 .description {
-  left: 0;
-  width: 100%;
-  text-align: center;
+.section-1 .description .sub-description {
 }
 
-.section-1 .description .sub-description,
-.mobile-section-1 .description .sub-description {
-}
-
-.section-1 .description b,
-.mobile-section-1 .description b {
+.section-1 .description b {
   font-weight: 800;
 }
 
 .section-1 .title {
   top: calc(55.9% - 240px);
-  font-size: 80px;
+  font-size: min(80px, 10vw);
   line-height: 85px;
 }
 
@@ -359,26 +340,36 @@ Section 4: Price Table 숨김 끝 -->
   letter-spacing: -0.4px;
 }
 
-.mobile-section-1 {
-  height: calc(100vh - 65px);
-  background-image: url(/image/common/backoffice_mobile.webp);
-}
+@media (max-width: 767.98px) {
+  .section-1 .title,
+  .section-1 .description {
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
 
-.mobile-section-1 .title {
-  @apply text-5xl;
-  top: calc(30.3% - 144px);
-}
+  .section-1 {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/backoffice_mobile.webp);
+  }
 
-.mobile-section-1 .description {
-  top: calc(44% - 65px);
-  font-size: 16px;
-  line-height: 24px;
-}
+  .section-1 .title {
+    font-size: min(48px, 10.5vw);
+    line-height: 1;
+    top: calc(30.3% - 144px);
+  }
 
-.mobile-section-1 .description .sub-description {
-  @apply mt-6;
+  .section-1 .description {
+    top: calc(44% - 65px);
+    font-size: 16px;
+    line-height: 24px;
+  }
 
-  font-size: 12px;
+  .section-1 .description .sub-description {
+    @apply mt-6;
+
+    font-size: 12px;
+  }
 }
 
 .section-2 .title {

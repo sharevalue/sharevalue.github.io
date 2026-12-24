@@ -1,18 +1,26 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
+const pageTitle = 'Flight & Travel Booking Engine · B2B2C | ShareValue'
+
+const pageDescription = 'An integrated booking engine supporting real-time flight booking, automated ticketing, charter and group flight sales, hotels, golf, and tours across B2C, B2B, and B2B2C travel distribution channels.'
+
+const schema = pageSchema('engine', 'en', pageDescription)
+
 useHead({
-  title: 'Booking Engine | Travel Booking & Sales Platform | ShareValue',
+  script: [schema.script],
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: 'A travel booking engine for flights, hotels, golf and tours. ShareValue supports B2C, B2B, corporate travel and customized travel sales with flexible system integration.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: 'Booking Engine | Travel Booking & Sales Platform | ShareValue'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -28,7 +36,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: 'A travel booking engine for flights, hotels, golf and tours, supporting B2C, B2B and corporate travel sales.'
+      content: pageDescription
     },
     {
       property: 'og:site_name',
@@ -44,7 +52,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: 'Booking Engine | Travel Booking & Sales Platform | ShareValue'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -56,14 +64,14 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: 'A travel booking engine for flights, hotels, golf and tours, supporting B2C, B2B and corporate travel sales.'
+      content: pageDescription
     }
   ],
 
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/engine'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -180,16 +188,14 @@ const engineProcessStages = [
 
 
 <template>
- <!-- ONLY VISIBLE ABOVE 768px-->
-<div class="section-1 use-full-bg-image hidden md:block">
+<div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
+    <h1 class="title">
+      <span class="block">Flight &amp; Travel</span>
+      <span class="block">Booking Engine</span>
+    </h1>
 
-    <div class="title">
-      <div>One Engine for</div>
-      <div>Travel Business</div>
-    </div>
-
-    <div class="description">
+    <div class="description hidden md:block">
       <div>
         Flights · Hotels · Golf · Tours · Packages · Tailor-Made Travel
       </div>
@@ -197,19 +203,7 @@ const engineProcessStages = [
         Connect search, booking, and payment in one booking engine.
       </div>
     </div>
-
-  </div>
-</div>
-  <!-- ONLY VISIBLE UNDER 768px-->
-<div class="mobile-section-1 use-full-bg-image md:hidden">
-  <div class="px-5 default-container">
-
-    <div class="title">
-      <div>One Engine for</div>
-      <div>Travel Business</div>
-    </div>
-
-    <div class="description">
+    <div class="description md:hidden">
       <div>Flights · Hotels · Golf · Tours</div>
       <div>Packages · Tailor-Made Travel</div>
 
@@ -218,18 +212,16 @@ const engineProcessStages = [
         in one booking engine.
       </div>
     </div>
-
   </div>
 </div>
   <!-- Section 2 -->
-<!-- Section 2 -->
 <div class="py-11 bg-secondary-500 c-white md:py-8 section-2">
   <div class="px-5 text-center md:px-25 lg:px-15 default-container">
-    <div class="title">
+    <h2 class="title">
       <span class="inline-block">
-        B2C&nbsp;&nbsp;·&nbsp;&nbsp;B2B&nbsp;&nbsp;·&nbsp;&nbsp;Corporate Travel&nbsp;&nbsp;·&nbsp;&nbsp;Tailor-Made Travel&nbsp;&nbsp;·&nbsp;&nbsp;All Sales Channels in One Engine
+        B2C · B2B · B2B2C&nbsp;&nbsp;·&nbsp;&nbsp;Corporate Travel&nbsp;&nbsp;·&nbsp;&nbsp;Tailor-Made Travel&nbsp;&nbsp;·&nbsp;&nbsp;One Engine for All Channels
       </span>
-    </div>
+    </h2>
   </div>
 </div>
   <div class="bg-white py-16.5 md:px-10 lg:px-5 lg:py-37.5">
@@ -300,9 +292,9 @@ Section 4: Price Table 숨김 끝 -->
 <div id="engine_process"
      class="engine-process">
   <div class="px-5 default-container">
-    <div class="mb-8 md:mb-17.5 engine-process-title">
+    <h2 class="mb-8 md:mb-17.5 engine-process-title">
   Service Setup &amp; Launch Process
-</div>
+</h2>
 
     <div id="engine_process_content"
          class="engine-process-content">
@@ -319,7 +311,7 @@ Section 4: Price Table 숨김 끝 -->
             <span class="dot"/>
           </div>
 
-          <div class="engine-process-stage-title"
+          <h3 class="engine-process-stage-title"
                v-html="stage"/>
         </div>
       </div>
@@ -331,9 +323,9 @@ Section 4: Price Table 숨김 끝 -->
 </div>
 <div class="engine-faq">
   <div class="default-container">
-    <div class="support-title mb-8 md:mb-17.5">
+    <h2 class="support-title mb-8 md:mb-17.5">
   Frequently Asked Questions
-</div>
+</h2>
 <Faq faq-type="SBP"/>
   </div>
 </div>
@@ -342,8 +334,7 @@ Section 4: Price Table 숨김 끝 -->
 
 <style scoped>
 
-.section-1,
-.mobile-section-1 {
+.section-1 {
   @apply c-white;
 
   background-color: #154999;
@@ -356,8 +347,7 @@ Section 4: Price Table 숨김 끝 -->
   background-image: url(/image/common/engine.webp);
 }
 
-.section-1 .title,
-.mobile-section-1 .title {
+.section-1 .title {
   font-family: Raleway;
   position: absolute;
   font-weight: 800;
@@ -368,8 +358,7 @@ Section 4: Price Table 숨김 끝 -->
   -o-animation: fadein 1s; /* Opera */
 }
 
-.section-1 .description,
-.mobile-section-1 .description {
+.section-1 .description {
   position: absolute;
   letter-spacing: -0.45px;
   text-align: left;
@@ -379,25 +368,16 @@ Section 4: Price Table 숨김 끝 -->
   -webkit-animation: fadein 2.5s; /* Safari and Chrome */
   -o-animation: fadein 2.5s; /* Opera */
 }
-.mobile-section-1 .title,
-.mobile-section-1 .description {
-  left: 0;
-  width: 100%;
-  text-align: center;
+.section-1 .description .sub-description {
 }
 
-.section-1 .description .sub-description,
-.mobile-section-1 .description .sub-description {
-}
-
-.section-1 .description b,
-.mobile-section-1 .description b {
+.section-1 .description b {
   font-weight: 800;
 }
 
 .section-1 .title {
   top: calc(55.9% - 240px);
-  font-size: 80px;
+  font-size: min(68px, 5vw);
   line-height: 85px;
 }
 
@@ -412,27 +392,37 @@ Section 4: Price Table 숨김 끝 -->
   letter-spacing: -0.4px;
 }
 
-.mobile-section-1 {
-  height: calc(100vh - 65px);
-  background-image: url(/image/common/engine_mobile.webp);
-}
+@media (max-width: 767.98px) {
+  .section-1 .title,
+  .section-1 .description {
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
 
-.mobile-section-1 .title {
-  @apply text-5xl;
-  top: calc(30.3% - 144px);
-}
+  .section-1 {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/engine_mobile.webp);
+  }
 
-.mobile-section-1 .description {
-  top: calc(39% - 65px);
-  font-size: 16px;
-  line-height: 24px;
-}
+  .section-1 .title {
+    font-size: min(48px, 8.6vw);
+    line-height: 1;
+    top: calc(30.3% - 144px);
+  }
 
-.mobile-section-1 .description .sub-description {
-  @apply mt-1;
+  .section-1 .description {
+    top: calc(39% - 65px);
+    font-size: 16px;
+    line-height: 24px;
+  }
 
-  font-size: 12px;
-   line-height: 18px;
+  .section-1 .description .sub-description {
+    @apply mt-1;
+
+    font-size: 12px;
+     line-height: 18px;
+  }
 }
 
 .section-2 .title {
