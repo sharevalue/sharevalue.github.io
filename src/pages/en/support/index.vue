@@ -1,6 +1,7 @@
 
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import { onMounted } from 'vue'
 import { COMPANY_ADDRESS_EN, COMPANY_LOCATION } from '~/utils/const/company'
 
@@ -8,7 +9,10 @@ const pageTitle = 'Travel Technology Solutions · Contact & Support | ShareValue
 
 const pageDescription = 'Contact ShareValue for inquiries about flight booking engines, charter and group flight management, B2B2C travel platforms, travel agency ERP, back-office solutions, SaaS subscriptions, and custom implementations.'
 
+const schema = pageSchema('support', 'en', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -69,7 +73,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/support'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -156,7 +160,7 @@ onMounted(() => {
   <!--INQUIRY-->
   <div id="inquiry"
        class="pt-20.5 pb-12.5 md:py-37.5">
-    <h2 class="sr-only">Contact us about SaaS or on-premises deployment</h2>
+    <h2 class="sr-only">Contact us about SaaS or custom implementations</h2>
     <Inquiry/>
   </div>
   <!-- Notices -->
@@ -215,7 +219,7 @@ onMounted(() => {
             </div>
           </div>
           <div class="hidden md:block address-caution">
-  * Contact us about SaaS or on-premises deployment.
+  * Contact us about SaaS or custom implementations.
 </div>
       </div>
     </div>

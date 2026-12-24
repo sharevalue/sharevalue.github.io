@@ -1,9 +1,13 @@
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 const pageTitle = '쉐어밸류 | 여행사 통합 운영 플랫폼 · 여행 IT 솔루션'
 
 const pageDescription = '쉐어밸류는 여행사, OTA 및 기업을 위한 여행 IT 플랫폼 및 SaaS 솔루션 전문기업입니다. 항공·호텔·골프·투어 예약, B2B2C 여행상품 유통, 여행사 ERP, 백오피스 및 업무 자동화를 지원하며 AI 기반 운영 자동화로 확장하고 있습니다.'
 
+const schema = pageSchema('home', 'ko', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -56,7 +60,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -78,7 +82,7 @@ useHead({
 </script>
 
 <template>
-  
+
   <div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
     <h1 class="text-3xl md:text-5xl title">

@@ -1,9 +1,13 @@
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 const pageTitle = 'ShareValue | All-in-One Travel Operations Platform'
 
 const pageDescription = 'ShareValue provides travel technology and SaaS solutions for travel agencies, OTAs, and enterprises, including booking engines, B2B2C travel distribution, travel agency ERP, back-office solutions, and workflow automation, with expansion into AI-powered travel operations.'
 
+const schema = pageSchema('home', 'en', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -64,7 +68,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -86,7 +90,7 @@ useHead({
 </script>
 
 <template>
- 
+
  <div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
     <h1 class="text-3xl md:text-5xl title">

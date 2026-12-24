@@ -1,12 +1,16 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
 const pageTitle = 'Travel Agency ERP & Back Office Automation | ShareValue'
 
 const pageDescription = 'An integrated travel agency ERP and back-office platform for customer management, bookings, sales, inventory, suppliers, charter and group flights, payments, and BSP settlement, with workflow automation and expansion into AI-powered operations.'
 
+const schema = pageSchema('back-office', 'en', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -67,7 +71,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/back-office'
+      href: schema.url
     },
     {
       rel: 'alternate',

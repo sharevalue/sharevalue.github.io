@@ -1,12 +1,16 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
 const pageTitle = '여행사 ERP · 백오피스 · 업무 자동화 | 쉐어밸류'
 
 const pageDescription = '여행사 ERP 및 백오피스 솔루션으로 고객, 예약·판매, 상품·인벤토리, 공급사, 전세기·단체항공, 결제 및 BSP 정산을 통합 관리합니다. 반복 업무 자동화를 지원하며 AI 기반 여행사 운영 업무 자동화로 확장하고 있습니다.'
 
+const schema = pageSchema('back-office', 'ko', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -59,7 +63,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/back-office'
+      href: schema.url
     },
     {
       rel: 'alternate',

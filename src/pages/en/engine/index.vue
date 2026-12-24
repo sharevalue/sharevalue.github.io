@@ -1,12 +1,16 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
 const pageTitle = 'Flight & Travel Booking Engine · B2B2C | ShareValue'
 
 const pageDescription = 'An integrated booking engine supporting real-time flight booking, automated ticketing, charter and group flight sales, hotels, golf, and tours across B2C, B2B, and B2B2C travel distribution channels.'
 
+const schema = pageSchema('engine', 'en', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -67,7 +71,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/en/engine'
+      href: schema.url
     },
     {
       rel: 'alternate',

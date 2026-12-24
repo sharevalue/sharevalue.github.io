@@ -1,6 +1,7 @@
 
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import { onMounted } from 'vue'
 import { COMPANY_ADDRESS, COMPANY_LOCATION } from '~/utils/const/company'
 
@@ -8,7 +9,10 @@ const pageTitle = '여행 IT 솔루션 도입 상담 · 서비스 문의 | 쉐�
 
 const pageDescription = '항공 예약 부킹엔진, 전세기·단체항공 운영 시스템, B2B2C 여행 플랫폼, 여행사 ERP 및 백오피스 솔루션의 SaaS 도입과 구축형 서비스에 관한 상담 및 이용 안내를 제공합니다.'
 
+const schema = pageSchema('support', 'ko', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -61,7 +65,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/support'
+      href: schema.url
     },
     {
       rel: 'alternate',

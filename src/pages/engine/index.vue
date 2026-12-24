@@ -1,12 +1,16 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
 const pageTitle = '항공·여행상품 예약 부킹엔진 · B2B2C | 쉐어밸류'
 
 const pageDescription = '실시간 항공 예약·자동발권, 전세기·단체항공 판매, 호텔·골프·투어 예약을 지원하는 여행상품 부킹엔진입니다. B2C·B2B·B2B2C 여행상품 유통과 다양한 판매 채널 및 시스템 연동을 지원합니다.'
 
+const schema = pageSchema('engine', 'ko', pageDescription)
+
 useHead({
+  script: [schema.script],
   title: pageTitle,
 
   meta: [
@@ -59,7 +63,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/engine'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -211,7 +215,7 @@ const engineProcessStages = [
   <div class="px-5 text-center md:px-25 lg:px-15 default-container">
     <h2 class="title">
       <span class="inline-block">
-        B2C · B2B · B2B2C&nbsp;&nbsp;·&nbsp;&nbsp;기업출장&nbsp;&nbsp;·&nbsp;&nbsp;맞춤여행&nbsp;&nbsp;·&nbsp;&nbsp;모든 판매 채널을 하나로
+        B2C · B2B · B2B2C&nbsp;&nbsp;·&nbsp;&nbsp;기업출장&nbsp;&nbsp;·&nbsp;&nbsp;맞춤여행&nbsp;&nbsp;·&nbsp;&nbsp;다양한 판매 채널을 하나로
       </span>
     </h2>
   </div>
