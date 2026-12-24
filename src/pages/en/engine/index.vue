@@ -191,8 +191,8 @@ const engineProcessStages = [
 <div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
     <h1 class="title">
-      <span class="block">Integrated Flight &amp;</span>
-      <span class="block">Travel Booking Engine</span>
+      <span class="block">Flight &amp; Travel</span>
+      <span class="block">Booking Engine</span>
     </h1>
 
     <div class="description hidden md:block">
@@ -377,7 +377,7 @@ Section 4: Price Table 숨김 끝 -->
 
 .section-1 .title {
   top: calc(55.9% - 240px);
-  font-size: min(80px, 8.6vw);
+  font-size: min(68px, 5vw);
   line-height: 85px;
 }
 

@@ -171,8 +171,8 @@ const backOfficeSpecList: Array<IProductSpec> = [
 <div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
     <h1 class="title">
-      <span class="block">여행사 ERP 및</span>
-      <span class="block">백오피스</span>
+      <span class="block">여행사 ERP</span>
+      <span class="block">통합 백오피스</span>
     </h1>
 
     <div class="description">
