@@ -2,17 +2,21 @@
 <script setup lang="ts">
 import {IProductSpec} from "~/types";
 
+const pageTitle = '항공·여행상품 예약 부킹엔진 · B2B2C | 쉐어밸류'
+
+const pageDescription = '실시간 항공 예약·자동발권, 전세기·단체항공 판매, 호텔·골프·투어 예약을 지원하는 여행상품 부킹엔진입니다. B2C·B2B·B2B2C 여행상품 유통과 다양한 판매 채널 및 시스템 연동을 지원합니다.'
+
 useHead({
-  title: '부킹엔진 | 여행사 예약·판매 시스템 | 쉐어밸류',
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: '항공, 숙박, 골프, 투어 등 다양한 여행상품의 예약과 판매를 지원하는 여행사 부킹엔진입니다. B2C·B2B·기업출장·맞춤여행 등 다양한 판매 채널과 시스템 연동을 지원합니다.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: '부킹엔진 | 여행사 예약·판매 시스템 | 쉐어밸류'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -28,7 +32,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: '항공, 숙박, 골프, 투어 등 다양한 여행상품의 예약과 판매를 지원하는 여행사 부킹엔진입니다.'
+      content: pageDescription
     },
     {
       name: 'twitter:card',
@@ -36,7 +40,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: '부킹엔진 | 여행사 예약·판매 시스템 | 쉐어밸류'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -48,7 +52,7 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: '항공, 숙박, 골프, 투어 등 다양한 여행상품의 예약과 판매를 지원하는 여행사 부킹엔진입니다.'
+      content: pageDescription
     }
   ],
 
@@ -172,16 +176,14 @@ const engineProcessStages = [
 
 
 <template>
- <!-- ONLY VISIBLE ABOVE 768px-->
-<div class="section-1 use-full-bg-image hidden md:block">
+<div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
+    <h1 class="title">
+      <span class="block">항공·여행상품</span>
+      <span class="block">통합 부킹엔진</span>
+    </h1>
 
-    <div class="title">
-      <div>여행 비즈니스</div>
-      <div>판매를 하나로</div>
-    </div>
-
-    <div class="description">
+    <div class="description hidden md:block">
       <div>
         항공 · 숙박 · 골프 · 투어 · 패키지 · 맞춤여행까지
       </div>
@@ -189,19 +191,7 @@ const engineProcessStages = [
         검색부터 예약, 결제까지 하나의 부킹엔진으로 연결합니다.
       </div>
     </div>
-
-  </div>
-</div>
-  <!-- ONLY VISIBLE UNDER 768px-->
-<div class="mobile-section-1 use-full-bg-image md:hidden">
-  <div class="px-5 default-container">
-
-    <div class="title">
-      <div>여행 비즈니스</div>
-      <div>판매를 하나로</div>
-    </div>
-
-    <div class="description">
+    <div class="description md:hidden">
       <div>
         항공 · 숙박 · 골프 · 투어
       </div>
@@ -214,17 +204,16 @@ const engineProcessStages = [
         하나의 부킹엔진으로 연결합니다.
       </div>
     </div>
-
   </div>
 </div>
   <!-- Section 2 -->
 <div class="py-11 bg-secondary-500 c-white md:py-8 section-2">
   <div class="px-5 text-center md:px-25 lg:px-15 default-container">
-    <div class="title">
+    <h2 class="title">
       <span class="inline-block">
-        B2C&nbsp;&nbsp;·&nbsp;&nbsp;B2B&nbsp;&nbsp;·&nbsp;&nbsp;기업출장&nbsp;&nbsp;·&nbsp;&nbsp;맞춤여행&nbsp;&nbsp;·&nbsp;&nbsp;다양한 판매 채널을 하나의 엔진으로
+        B2C · B2B · B2B2C&nbsp;&nbsp;·&nbsp;&nbsp;기업출장&nbsp;&nbsp;·&nbsp;&nbsp;맞춤여행&nbsp;&nbsp;·&nbsp;&nbsp;모든 판매 채널을 하나로
       </span>
-    </div>
+    </h2>
   </div>
 </div>
   <div class="bg-white py-16.5 md:px-10 lg:px-5 lg:py-37.5">
@@ -295,9 +284,9 @@ Section 4: Price Table 숨김 끝 -->
 <div id="engine_process"
      class="engine-process">
   <div class="px-5 default-container">
-    <div class="mb-8 md:mb-17.5 engine-process-title">
+    <h2 class="mb-8 md:mb-17.5 engine-process-title">
       서비스 계약 및 진행 절차
-    </div>
+    </h2>
 
     <div id="engine_process_content"
          class="engine-process-content">
@@ -314,7 +303,7 @@ Section 4: Price Table 숨김 끝 -->
             <span class="dot"/>
           </div>
 
-          <div class="engine-process-stage-title"
+          <h3 class="engine-process-stage-title"
                v-html="stage"/>
         </div>
       </div>
@@ -326,7 +315,7 @@ Section 4: Price Table 숨김 끝 -->
 </div>
 <div class="engine-faq">
   <div class="default-container">
-    <div class="support-title mb-8 md:mb-17.5">자주하는 질문</div>
+    <h2 class="support-title mb-8 md:mb-17.5">자주하는 질문</h2>
     <Faq faq-type="SBP"/>
   </div>
 </div>
@@ -335,8 +324,7 @@ Section 4: Price Table 숨김 끝 -->
 
 <style scoped>
 
-.section-1,
-.mobile-section-1 {
+.section-1 {
   @apply c-white;
 
   background-color: #154999;
@@ -349,8 +337,7 @@ Section 4: Price Table 숨김 끝 -->
   background-image: url(/image/common/engine.webp);
 }
 
-.section-1 .title,
-.mobile-section-1 .title {
+.section-1 .title {
   font-family: Raleway;
   position: absolute;
   font-weight: 800;
@@ -361,8 +348,7 @@ Section 4: Price Table 숨김 끝 -->
   -o-animation: fadein 1s; /* Opera */
 }
 
-.section-1 .description,
-.mobile-section-1 .description {
+.section-1 .description {
   position: absolute;
   letter-spacing: -0.45px;
   text-align: left;
@@ -372,19 +358,10 @@ Section 4: Price Table 숨김 끝 -->
   -webkit-animation: fadein 2.5s; /* Safari and Chrome */
   -o-animation: fadein 2.5s; /* Opera */
 }
-.mobile-section-1 .title,
-.mobile-section-1 .description {
-  left: 0;
-  width: 100%;
-  text-align: center;
+.section-1 .description .sub-description {
 }
 
-.section-1 .description .sub-description,
-.mobile-section-1 .description .sub-description {
-}
-
-.section-1 .description b,
-.mobile-section-1 .description b {
+.section-1 .description b {
   font-weight: 800;
 }
 
@@ -405,27 +382,37 @@ Section 4: Price Table 숨김 끝 -->
   letter-spacing: -0.4px;
 }
 
-.mobile-section-1 {
-  height: calc(100vh - 65px);
-  background-image: url(/image/common/engine_mobile.webp);
-}
+@media (max-width: 767.98px) {
+  .section-1 .title,
+  .section-1 .description {
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
 
-.mobile-section-1 .title {
-  @apply text-5xl;
-  top: calc(30.3% - 144px);
-}
+  .section-1 {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/engine_mobile.webp);
+  }
 
-.mobile-section-1 .description {
- top: calc(39% - 65px);
-  font-size: 16px;
-  line-height: 24px;
-}
+  .section-1 .title {
+    font-size: min(48px, 13vw);
+    line-height: 1;
+    top: calc(30.3% - 144px);
+  }
 
-.mobile-section-1 .description .sub-description {
-  @apply mt-1;
+  .section-1 .description {
+   top: calc(39% - 65px);
+    font-size: 16px;
+    line-height: 24px;
+  }
 
-  font-size: 12px;
-  line-height: 18px;
+  .section-1 .description .sub-description {
+    @apply mt-1;
+
+    font-size: 12px;
+    line-height: 18px;
+  }
 }
 
 .section-2 .title {

@@ -4,17 +4,21 @@
 import { onMounted } from 'vue'
 import { COMPANY_ADDRESS_EN, COMPANY_LOCATION } from '~/utils/const/company'
 
+const pageTitle = 'Travel Technology Solutions · Contact & Support | ShareValue'
+
+const pageDescription = 'Contact ShareValue for inquiries about flight booking engines, charter and group flight management, B2B2C travel platforms, travel agency ERP, back-office solutions, SaaS subscriptions, and custom implementations.'
+
 useHead({
-  title: 'Support | Service Inquiries & Help | ShareValue',
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: 'Find answers to frequently asked questions and contact ShareValue for service inquiries. Get support for our booking engine, back-office platform and travel business solutions.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: 'Support | Service Inquiries & Help | ShareValue'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -30,7 +34,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: 'Find answers to frequently asked questions and contact ShareValue for support with our booking engine, back-office platform and travel business solutions.'
+      content: pageDescription
     },
     {
       property: 'og:site_name',
@@ -46,7 +50,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: 'Support | Service Inquiries & Help | ShareValue'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -58,7 +62,7 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: 'Find answers to frequently asked questions and contact ShareValue for support with our booking engine and travel business solutions.'
+      content: pageDescription
     }
   ],
 
@@ -128,6 +132,7 @@ onMounted(() => {
 </script>
 
 <template>
+  <h1 class="sr-only">Travel Technology Solutions · Contact &amp; Support</h1>
   <div class="px-7.5 py-4 md:py-8 support-cs bg-primary-500 c-white">
   <div class="default-container flex text-center flex-col md:text-left md:flex-row justify-between">
     <div class="support-cs-number">
@@ -151,28 +156,29 @@ onMounted(() => {
   <!--INQUIRY-->
   <div id="inquiry"
        class="pt-20.5 pb-12.5 md:py-37.5">
+    <h2 class="sr-only">Contact us about SaaS or on-premises deployment</h2>
     <Inquiry/>
   </div>
   <!-- Notices -->
 <div class="support-notice py-16 md:px-5 md:py-37.5">
   <div class="default-container">
-    <div class="support-title mb-8 md:mb-17.5">Notices</div>
+    <h2 class="support-title mb-8 md:mb-17.5">Notices</h2>
     <Notice/>
   </div>
 </div>
   <!-- Frequently Asked Questions -->
 <div class="support-faq py-16 md:px-5 md:py-37.5">
   <div class="default-container">
-    <div class="support-title mb-8 md:mb-17.5">
+    <h2 class="support-title mb-8 md:mb-17.5">
       Frequently Asked Questions
-    </div>
+    </h2>
     <Faq/>
   </div>
 </div>
   <!--CONTACT US-->
   <div id="contact_us"
        class="shadow-md">
-    <div class="support-title normal-letter-spacing mb-8 md:mb-17.5">CONTACT US</div>
+    <h2 class="support-title normal-letter-spacing mb-8 md:mb-17.5">CONTACT US</h2>
     <div class="flex flex-col md:flex-row justify-between">
       <div class="contact-us-map">
         <div>
@@ -181,7 +187,7 @@ onMounted(() => {
       </div>
       <div class="contact-us-address">
   <div>
-    <div class="address-title" style="color:#fff;">Location</div>
+    <h3 class="address-title" style="color:#fff;">Location</h3>
           <div class="address-content flex flex-col text-left">
             <div class="flex flex-col md:flex-row md:items-center pl-0.5 ">
               <div class="flex flex-row">
@@ -209,7 +215,7 @@ onMounted(() => {
             </div>
           </div>
           <div class="hidden md:block address-caution">
-  * Feel free to contact us with any service-related inquiries.
+  * Contact us about SaaS or on-premises deployment.
 </div>
       </div>
     </div>

@@ -1,16 +1,19 @@
 <script setup lang="ts">
+const pageTitle = '쉐어밸류 | 여행사 통합 운영 플랫폼 · 여행 IT 솔루션'
+
+const pageDescription = '쉐어밸류는 여행사, OTA 및 기업을 위한 여행 IT 플랫폼 및 SaaS 솔루션 전문기업입니다. 항공·호텔·골프·투어 예약, B2B2C 여행상품 유통, 여행사 ERP, 백오피스 및 업무 자동화를 지원하며 AI 기반 운영 자동화로 확장하고 있습니다.'
+
 useHead({
-  title: '쉐어밸류 | 여행 비즈니스 통합 운영 플랫폼',
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: '항공·숙박·골프·투어 예약부터 고객, 상품, 공급사, 결제와 정산까지 여행 비즈니스 운영을 하나의 플랫폼으로 연결합니다. 부킹엔진부터 백오피스, 업무 자동화까지 쉐어밸류에서 만나보세요.'
+      content: pageDescription
     },
-
     {
       property: 'og:title',
-      content: '쉐어밸류 | 여행 비즈니스 통합 운영 플랫폼'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -26,16 +29,15 @@ useHead({
     },
     {
       property: 'og:description',
-      content: '예약부터 운영, 결제와 정산까지 여행 비즈니스를 하나의 플랫폼으로 연결합니다.'
+      content: pageDescription
     },
-
     {
       name: 'twitter:card',
       content: 'summary_large_image'
     },
     {
       name: 'twitter:title',
-      content: '쉐어밸류 | 여행 비즈니스 통합 운영 플랫폼'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -47,7 +49,7 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: '예약부터 운영, 결제와 정산까지 여행 비즈니스를 하나의 플랫폼으로 연결합니다.'
+      content: pageDescription
     }
   ],
 
@@ -76,56 +78,37 @@ useHead({
 </script>
 
 <template>
-  <!--ONLY VISIBLE ABOVE 768px-->
-  <div class="section-1 use-full-bg-image hidden md:block">
-    <div class="px-5 default-container">
-        <div class="text-3xl md:text-5xl title">
-            여행 비즈니스를 위한<br>
-            통합 운영 플랫폼<br>
+  
+  <div class="section-1 use-full-bg-image">
+  <div class="px-5 default-container">
+    <h1 class="text-3xl md:text-5xl title">
+      여행 비즈니스를 위한<br>
+      통합 운영 플랫폼<br>
 
-            <b style="color:#22B8E6;">
-                예약 · 운영 · 정산
-            </b><br>
+      <b style="color:#22B8E6;">
+        예약 · 운영 · 정산
+      </b><br>
 
-            고객관리까지 한 번에!
-        </div>
+      고객관리까지 한 번에!
+    </h1>
 
-        <div class="description">
-            복잡한 여행 업무를 하나의 플랫폼으로 연결합니다.
-        </div>
+    <div class="description">
+      복잡한 여행 업무를<br class="md:hidden">
+      하나의 플랫폼으로 연결합니다.
     </div>
-</div>
-  <!--ONLY VISIBLE UNDER 768px-->
-  <div class="section-1 mobile use-full-bg-image md:hidden">
-    <div class="px-5 default-container">
-        <div class="text-3xl md:text-5xl title">
-            여행 비즈니스를 위한<br>
-            통합 운영 플랫폼<br>
-
-            <b style="color:#22B8E6;">
-                예약 · 운영 · 정산
-            </b><br>
-
-            고객관리까지 한 번에!
-        </div>
-
-        <div class="description">
-            복잡한 여행 업무를<br>
-            하나의 플랫폼으로 연결합니다.
-        </div>
-    </div>
+  </div>
 </div>
  <div class="py-25 md:py-50 section-2">
   <div class="px-5 default-container">
-    <div class="text-2xl md:text-5xl title">
-      <div class="title-eng md:inline-block">쉐어밸류 플랫폼&nbsp;=&nbsp;</div>
-      <div class="md:inline-block">여행 업무 통합 운영</div>
-    </div>
+<h2 class="text-2xl md:text-5xl title">
+  <span class="title-eng block md:inline-block">쉐어밸류 플랫폼&nbsp;=&nbsp;</span>
+  <span class="block md:inline-block">여행 업무 통합 운영</span>
+</h2>
 
     <div class="text-lg md:text-xl description">
       <div>
         30년 여행 산업 경험과 SaaS 기술로<br>
-        예약·운영·정산 업무를 하나의 플랫폼으로 연결합니다.
+        B2B2C 여행상품 유통과 여행사 ERP를 연결합니다.
       </div>
     </div>
 
@@ -140,7 +123,7 @@ useHead({
               alt="예약플랫폼"
             >
           </div>
-          <div class="icon-title">예약 플랫폼</div>
+          <h3 class="icon-title">예약 플랫폼</h3>
           <div class="icon-description">항공· 숙박· 상품</div>
         </div>
 
@@ -155,7 +138,7 @@ useHead({
               alt="운영자동화"
             >
           </div>
-          <div class="icon-title">운영 자동화</div>
+          <h3 class="icon-title">운영 자동화</h3>
           <div class="icon-description">예약· 공급· 정산</div>
         </div>
       </div>
@@ -174,7 +157,7 @@ useHead({
               alt="AI지원"
             >
           </div>
-          <div class="icon-title">AI 업무지원</div>
+          <h3 class="icon-title">AI 업무지원</h3>
           <div class="icon-description">업무 자동화</div>
         </div>
 
@@ -189,7 +172,7 @@ useHead({
               alt="성장지원"
             >
           </div>
-          <div class="icon-title">성장지원</div>
+          <h3 class="icon-title">성장지원</h3>
           <div class="icon-description">운영 혁신</div>
         </div>
       </div>
@@ -198,10 +181,10 @@ useHead({
 </div>
   <div class="section-3 py-25 md:py-50">
   <div class="px-5 default-container">
-    <div class="text-2xl md:text-4xl title">
-      <div>하나의 플랫폼으로 연결되는</div>
-      <div>여행 비즈니스 운영 생태계</div>
-    </div>
+    <h2 class="text-2xl md:text-4xl title">
+      <span class="block">하나의 플랫폼으로 연결되는</span>
+      <span class="block">여행 비즈니스 운영 생태계</span>
+    </h2>
 
     <div class="content flex justify-center md:justify-between items-center">
       <div class="text-center text-xl mb-10 md:mb-0 md:text-left md:text-4xl slogans">
@@ -257,6 +240,13 @@ useHead({
 </template>
 
 <style scoped>
+h2.title {
+  margin-top: 0;
+}
+
+h3.icon-title {
+  margin: 0;
+}
 .section-1,
 .section-2,
 .section-3 {
@@ -270,24 +260,7 @@ useHead({
   text-align: left;
 }
 
-.section-1.mobile {
-  background-image: url(/image/common/index_mobile.webp);
-  text-align: center;
-}
 
-.section-1.mobile .title {
-  top: calc(35.1% - 5em);
- left: 0;
-    width: 100%;
-    text-align: center; 
-}
-
-.section-1.mobile .description {
-  top: calc(47.7% - 5em);
-  left: 0;
-    width: 100%;
-    text-align: center;
-}
 
 .section-1 .title {
   position: absolute;
@@ -511,5 +484,30 @@ useHead({
   background-image: linear-gradient(to top, #063c83, #1eb6ff);
   color: #ffffff;
   font-weight: 300;
+}
+h1.title {
+  margin: 0;
+}
+
+@media (max-width: 767.98px) {
+  .section-1.use-full-bg-image {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/index_mobile.webp);
+    text-align: center;
+  }
+
+  .section-1 .title {
+    top: calc(35.1% - 5em);
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-1 .description {
+    top: calc(47.7% - 5em);
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
 }
 </style>

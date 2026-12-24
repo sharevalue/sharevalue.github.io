@@ -4,17 +4,21 @@
 import { onMounted } from 'vue'
 import { COMPANY_ADDRESS, COMPANY_LOCATION } from '~/utils/const/company'
 
+const pageTitle = '여행 IT 솔루션 도입 상담 · 서비스 문의 | 쉐어밸류'
+
+const pageDescription = '항공 예약 부킹엔진, 전세기·단체항공 운영 시스템, B2B2C 여행 플랫폼, 여행사 ERP 및 백오피스 솔루션의 SaaS 도입과 구축형 서비스에 관한 상담 및 이용 안내를 제공합니다.'
+
 useHead({
-  title: '고객센터 | 서비스 문의 및 이용 안내 | 쉐어밸류',
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: '쉐어밸류 서비스 이용에 관한 자주하는 질문과 서비스 문의를 확인하세요. 부킹엔진, 백오피스 및 여행 비즈니스 플랫폼 도입과 이용에 대해 안내해드립니다.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: '고객센터 | 서비스 문의 및 이용 안내 | 쉐어밸류'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -30,7 +34,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: '쉐어밸류의 부킹엔진, 백오피스 및 여행 비즈니스 플랫폼에 대한 자주하는 질문과 서비스 문의를 확인하세요.'
+      content: pageDescription
     },
     {
       name: 'twitter:card',
@@ -38,7 +42,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: '고객센터 | 서비스 문의 및 이용 안내 | 쉐어밸류'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -50,7 +54,7 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: '쉐어밸류의 부킹엔진, 백오피스 및 여행 비즈니스 플랫폼에 대한 자주하는 질문과 서비스 문의를 확인하세요.'
+      content: pageDescription
     }
   ],
 
@@ -120,6 +124,7 @@ onMounted(() => {
 </script>
 
 <template>
+  <h1 class="sr-only">여행 IT 솔루션 도입 상담 및 고객 지원</h1>
   <div class="px-7.5 py-4 md:py-8 support-cs bg-primary-500 c-white">
     <div class="default-container flex text-center flex-col md:text-left md:flex-row justify-between">
       <div class="support-cs-number">
@@ -140,26 +145,27 @@ onMounted(() => {
   <!--INQUIRY-->
   <div id="inquiry"
        class="pt-20.5 pb-12.5 md:py-37.5">
+    <h2 class="sr-only">SaaS 및 구축형 도입 문의</h2>
     <Inquiry/>
   </div>
   <!--공지사항-->
   <div class="support-notice py-16 md:px-5 md:py-37.5">
     <div class="default-container">
-      <div class="support-title mb-8 md:mb-17.5">공지사항</div>
+      <h2 class="support-title mb-8 md:mb-17.5">공지사항</h2>
       <Notice/>
     </div>
   </div>
   <!--자주하는 질문-->
   <div class="support-faq py-16 md:px-5 md:py-37.5">
     <div class="default-container">
-      <div class="support-title mb-8 md:mb-17.5">자주하는 질문</div>
+      <h2 class="support-title mb-8 md:mb-17.5">자주하는 질문</h2>
       <Faq/>
     </div>
   </div>
   <!--CONTACT US-->
   <div id="contact_us"
        class="shadow-md">
-    <div class="support-title normal-letter-spacing mb-8 md:mb-17.5">CONTACT US</div>
+    <h2 class="support-title normal-letter-spacing mb-8 md:mb-17.5">CONTACT US</h2>
     <div class="flex flex-col md:flex-row justify-between">
       <div class="contact-us-map">
         <div>
@@ -168,7 +174,7 @@ onMounted(() => {
       </div>
       <div class="contact-us-address">
         <div>
-          <div class="address-title" style="color:#fff;">오시는 길</div>
+          <h3 class="address-title" style="color:#fff;">오시는 길</h3>
           <div class="address-content flex flex-col text-left">
             <div class="flex flex-col md:flex-row md:items-center pl-0.5 ">
               <div class="flex flex-row">
@@ -196,7 +202,7 @@ onMounted(() => {
             </div>
           </div>
           <div class="hidden md:block address-caution">
-  * 서비스 관련 문의는 언제든 연락해주세요.
+  * SaaS 및 구축형 도입 상담은 언제든 문의해 주세요.
 </div>
       </div>
     </div>

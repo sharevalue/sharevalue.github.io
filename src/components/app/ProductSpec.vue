@@ -17,10 +17,10 @@ const props = defineProps({
              alt="아이콘"/>
       </div>
     </div>
-    <div class="product-spec-title text-center">
+    <h3 class="product-spec-title text-center">
       <slot name="title">
       </slot>
-    </div>
+    </h3>
     <div class="product-spec-list">
       <ul>
         <slot name="list">

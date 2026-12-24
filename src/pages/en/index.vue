@@ -1,15 +1,19 @@
 <script setup lang="ts">
+const pageTitle = 'ShareValue | All-in-One Travel Operations Platform'
+
+const pageDescription = 'ShareValue provides travel technology and SaaS solutions for travel agencies, OTAs, and enterprises, including booking engines, B2B2C travel distribution, travel agency ERP, back-office solutions, and workflow automation, with expansion into AI-powered travel operations.'
+
 useHead({
-  title: 'ShareValue | Travel Business Operation Platform',
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: 'Connect booking, customer management, travel inventory, suppliers, payments and settlement in one platform. ShareValue provides integrated booking engines, back-office solutions and travel operations automation.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: 'ShareValue | Travel Business Operation Platform'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -25,7 +29,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: "Connect booking, operations, payments and settlement with ShareValue's integrated platform for travel businesses."
+      content: pageDescription
     },
     {
       property: 'og:site_name',
@@ -41,7 +45,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: 'ShareValue | Travel Business Operation Platform'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -53,7 +57,7 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: "Connect booking, operations, payments and settlement with ShareValue's integrated platform for travel businesses."
+      content: pageDescription
     }
   ],
 
@@ -78,64 +82,43 @@ useHead({
       href: 'https://www.sharevaluecorp.com/'
     }
   ]
-});
+})
 </script>
 
 <template>
-  <!--ONLY VISIBLE ABOVE 768px-->
-  <div class="section-1 use-full-bg-image hidden md:block">
+ 
+ <div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
-    <div class="text-3xl md:text-5xl title">
+    <h1 class="text-3xl md:text-5xl title">
       All-in-One Platform<br>
       for Travel Business<br>
+      <br class="md:hidden">
 
-      <b style="color:#16c7d9;">
+      <b class="hero-accent">
         Book · Manage · Settle
       </b><br>
 
       Everything Connected!
-    </div>
+    </h1>
 
     <div class="description">
-      Simplify your travel operations with one connected platform.
-    </div>
-  </div>
-</div>
- <!-- ONLY VISIBLE UNDER 768px-->
-<div class="section-1 mobile use-full-bg-image md:hidden">
-  <div class="px-5 default-container">
-
-    <div class="text-3xl md:text-5xl title">
-      All-in-One Platform<br>
-      for Travel Business<br>
-      <br>
-
-      <b style="color:#00eaff;">
-        Book · Manage · Settle
-      </b><br>
-
-      Everything Connected!
-    </div>
-
-    <div class="description">
-      Simplify your travel operations<br>
+      Simplify your travel operations<br class="md:hidden">
       with one connected platform.
     </div>
-
   </div>
 </div>
  <div class="py-25 md:py-50 section-2">
   <div class="px-5 default-container">
 
-    <div class="text-2xl md:text-5xl title">
-      <div class="title-eng md:inline-block">Share Value Platform &nbsp;=&nbsp;</div>
-      <div class="md:inline-block">All-in-One Travel Operations</div>
-    </div>
+    <h2 class="text-2xl md:text-5xl title">
+      <span class="title-eng block md:inline-block">Share Value Platform &nbsp;=&nbsp;</span>
+      <span class="block md:inline-block">All-in-One Travel Operations</span>
+    </h2>
 
     <div class="text-lg md:text-xl description">
       <div>
         30 years of travel expertise meets SaaS technology.<br>
-        Connect booking, operations, and settlement in one platform.
+        Connect B2B2C travel distribution and travel agency ERP.
       </div>
     </div>
 
@@ -150,7 +133,7 @@ useHead({
                  height="60"
                  alt="Booking">
           </div>
-          <div class="icon-title">Booking</div>
+          <h3 class="icon-title">Booking</h3>
           <div class="icon-description">Air · Hotel · Tour</div>
         </div>
 
@@ -163,7 +146,7 @@ useHead({
                  height="60"
                  alt="Operations">
           </div>
-          <div class="icon-title">Operations</div>
+          <h3 class="icon-title">Operations</h3>
           <div class="icon-description">Manage · Settle</div>
         </div>
 
@@ -182,7 +165,7 @@ useHead({
                  height="60"
                  alt="AI Support">
           </div>
-          <div class="icon-title">AI Support</div>
+          <h3 class="icon-title">AI Support</h3>
           <div class="icon-description">Work Automation</div>
         </div>
 
@@ -195,7 +178,7 @@ useHead({
                  height="60"
                  alt="Growth">
           </div>
-          <div class="icon-title">Growth</div>
+          <h3 class="icon-title">Growth</h3>
           <div class="icon-description">Scale Up</div>
         </div>
 
@@ -207,10 +190,10 @@ useHead({
   <div class="section-3 py-25 md:py-50">
   <div class="px-5 default-container">
 
-    <div class="text-2xl md:text-4xl title">
-      <div>Connected Travel Business</div>
-      <div>Ecosystem on One Platform</div>
-    </div>
+    <h2 class="text-2xl md:text-4xl title">
+     <span class="block">Connected Travel Business</span>
+     <span class="block">Ecosystem on One Platform</span>
+    </h2>
 
     <div class="content flex justify-center md:justify-between items-center">
 
@@ -269,6 +252,13 @@ useHead({
 </template>
 
 <style scoped>
+h2.title {
+  margin-top: 0;
+}
+
+h3.icon-title {
+  margin: 0;
+}
 .section-1,
 .section-2,
 .section-3 {
@@ -282,24 +272,6 @@ useHead({
   text-align: left;
 }
 
-.section-1.mobile {
-  background-image: url(/image/common/index_mobile.webp);
-  text-align: center;
-}
-
-.section-1.mobile .title {
-  top: calc(35.1% - 5em);
- left: 0;
-    width: 100%;
-    text-align: center; 
-}
-
-.section-1.mobile .description {
-  top: calc(47.7% - 5em);
-  left: 0;
-    width: 100%;
-    text-align: center;
-}
 
 .section-1 .title {
   position: absolute;
@@ -423,12 +395,7 @@ useHead({
   }
 }
 
-/* English Mobile Hero - description position */
-@media (max-width: 767px) {
-  .section-1.mobile .description {
-    top: calc(53% - 5em);
-  }
-}
+
 .section-3 .title {
   font-weight: bold;
   font-stretch: normal;
@@ -530,5 +497,38 @@ useHead({
   background-image: linear-gradient(to top, #063c83, #1eb6ff);
   color: #ffffff;
   font-weight: 300;
+}
+h1.title {
+  margin: 0;
+}
+
+.section-1 .hero-accent {
+  color: #16c7d9;
+}
+
+@media (max-width: 767.98px) {
+  .section-1.use-full-bg-image {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/index_mobile.webp);
+    text-align: center;
+  }
+
+  .section-1 .title {
+    top: calc(35.1% - 5em);
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-1 .description {
+    top: calc(53% - 5em);
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-1 .hero-accent {
+    color: #00eaff;
+  }
 }
 </style>
