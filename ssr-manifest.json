@@ -1,7 +1,7 @@
 {
   "vite/modulepreload-polyfill": [],
   "\u0000commonjsHelpers.js": [],
-  "\u0000C:/git/sharevalue.github.io-dev/node_modules/nprogress/nprogress.js?commonjs-module": [],
+  "\u0000/Users/sharevalue/orca/workspaces/sharevalue.github.io/node_modules/nprogress/nprogress.js?commonjs-module": [],
   "node_modules/nprogress/nprogress.js": [],
   "src/modules/nprogress.ts": [],
   "vite/preload-helper": [],
@@ -15,321 +15,322 @@
   "node_modules/vite-ssg/dist/chunks/state.mjs": [],
   "node_modules/vite-ssg/dist/chunks/ClientOnly.mjs": [],
   "node_modules/vite-ssg/dist/index.mjs": [],
-  "../../image/logo/kakao-logo-yellow.png": [],
+  "../../../../../image/logo/kakao-logo-yellow.png": [],
   "src/components/app/layout/kakao-chatting.vue?vue&type=style&index=0&scoped=true&lang.css": [],
   "plugin-vue:export-helper": [],
   "src/components/app/layout/kakao-chatting.vue": [],
-  "../../image/logo/klbo.webp": [],
-  "../../image/logo/koita.webp": [],
-  "../../image/logo/startup.webp": [],
+  "../../../../../image/logo/klbo.webp": [],
+  "../../../../../image/logo/koita.webp": [],
+  "../../../../../image/logo/startup.webp": [],
   "src/utils/const/company.ts": [],
   "src/components/app/layout/VFooter.vue?vue&type=style&index=0&scoped=true&lang.css": [],
   "src/components/app/layout/VFooter.vue": [],
-  "../../image/logo/ci.png": [],
+  "../../../../../image/logo/ci.png": [],
   "src/components/app/layout/VHeader.vue?vue&type=style&index=0&scoped=true&lang.css": [],
   "src/components/app/layout/VHeader.vue": [],
   "src/layouts/default.vue": [],
-  "../../@vite-plugin-vue-layouts/generated-layouts": [],
+  "../../../../../@vite-plugin-vue-layouts/generated-layouts": [],
   "src/App.vue?vue&type=style&index=0&lang.css": [],
   "src/App.vue": [],
-  "../../image/icon/ico_index_reserve.webp": [],
-  "../../image/icon/ico_index_admin.webp": [],
-  "../../image/icon/ico_index_ai.webp": [],
-  "../../image/icon/ico_index_growth.webp": [],
+  "../../../../../image/icon/ico_index_reserve.webp": [],
+  "../../../../../image/icon/ico_index_admin.webp": [],
+  "../../../../../image/icon/ico_index_ai.webp": [],
+  "../../../../../image/icon/ico_index_growth.webp": [],
+  "src/utils/structuredData.ts": [],
   "src/pages/index.vue?vue&type=style&index=0&scoped=true&lang.css": [],
   "src/pages/index.vue": [],
-  "../../@vite-plugin-pages/generated-pages?id=~pages": [],
+  "../../../../../@vite-plugin-pages/generated-pages?id=~pages": [],
   "node_modules/@formkit/auto-animate/index.mjs": [],
   "node_modules/@formkit/auto-animate/vue/index.mjs": [],
   "node_modules/@unocss/reset/tailwind.css": [],
   "src/styles/main.css": [],
-  "../../__uno.css": [],
+  "../../../../../__uno.css": [],
   "src/main.ts": [],
   "index.html": [],
-  "assets/app.da84d916.js-unocss-hash.css": [],
+  "assets/app.a7792c55.js-unocss-hash.css": [],
   "node_modules/workbox-window/build/workbox-window.prod.es5.mjs": [
-    "/assets/virtual_pwa-register.0e447193.js"
+    "/assets/virtual_pwa-register.9b01f6a2.js"
   ],
-  "../../@vite-plugin-pwa/virtual:pwa-register": [
-    "/assets/virtual_pwa-register.0e447193.js"
+  "../../../../../@vite-plugin-pwa/virtual:pwa-register": [
+    "/assets/virtual_pwa-register.9b01f6a2.js"
   ],
   "src/layouts/404.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/404.6c0e29f4.js",
-    "/assets/404.f02705b8.css"
+    "/assets/404.b97ee38e.js",
+    "/assets/404.9c9b7e8f.css"
   ],
   "src/layouts/404.vue": [
-    "/assets/404.6c0e29f4.js",
-    "/assets/404.f02705b8.css"
+    "/assets/404.b97ee38e.js",
+    "/assets/404.9c9b7e8f.css"
   ],
   "src/pages/404.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/404.e2a4cf99.js",
-    "/assets/404.8ca2f87d.css"
+    "/assets/404.93849d96.js",
+    "/assets/404.7c125103.css"
   ],
   "src/pages/404.vue": [
-    "/assets/404.e2a4cf99.js",
-    "/assets/404.8ca2f87d.css"
+    "/assets/404.93849d96.js",
+    "/assets/404.7c125103.css"
   ],
-  "../../@vite-plugin-pages/route-block": [
-    "/assets/route-block.67f66939.js"
+  "../../../../../@vite-plugin-pages/route-block": [
+    "/assets/route-block.b5bad31b.js"
   ],
   "src/pages/[...all].vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/_...all_.e72030d6.js",
-    "/assets/_...all_.5e6c6c65.css"
+    "/assets/_...all_.74b880e3.js",
+    "/assets/_...all_.636543ab.css"
   ],
   "src/pages/[...all].vue": [
-    "/assets/_...all_.e72030d6.js",
-    "/assets/_...all_.5e6c6c65.css"
+    "/assets/_...all_.74b880e3.js",
+    "/assets/_...all_.636543ab.css"
   ],
   "src/pages/back-office/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.6c3676e5.js",
-    "/assets/index.40a77084.css"
+    "/assets/index.4ed95227.js",
+    "/assets/index.8bf02a81.css"
   ],
   "src/pages/back-office/index.vue": [
-    "/assets/index.6c3676e5.js",
-    "/assets/index.40a77084.css"
+    "/assets/index.4ed95227.js",
+    "/assets/index.8bf02a81.css"
   ],
   "src/components/core/Pagination.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "src/components/core/Pagination.vue": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
-  "\u0000C:/git/sharevalue.github.io-dev/node_modules/axios/lib/axios.js?commonjs-module": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+  "\u0000/Users/sharevalue/orca/workspaces/sharevalue.github.io/node_modules/axios/lib/axios.js?commonjs-module": [
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/bind.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/utils.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/buildURL.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/InterceptorManager.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/normalizeHeaderName.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/AxiosError.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/defaults/transitional.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/toFormData.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/settle.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/cookies.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/isAbsoluteURL.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/combineURLs.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/buildFullPath.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/parseHeaders.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/isURLSameOrigin.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/cancel/CanceledError.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/parseProtocol.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/adapters/xhr.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/null.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/defaults/index.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/transformData.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/cancel/isCancel.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/dispatchRequest.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/mergeConfig.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/env/data.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/validator.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/core/Axios.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/cancel/CancelToken.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/spread.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/helpers/isAxiosError.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/lib/axios.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "node_modules/axios/index.js": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "src/components/app/support/Faq.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "src/components/app/support/Faq.vue": [
-    "/assets/Faq.aa63981a.js",
-    "/assets/Faq.f38f8f39.css"
+    "/assets/Faq.c0e1b74e.js",
+    "/assets/Faq.584c5021.css"
   ],
   "src/components/app/ProductSpec.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/ProductSpec.c1b519ab.js",
-    "/assets/ProductSpec.5f589c06.css"
+    "/assets/ProductSpec.0a2c75b9.js",
+    "/assets/ProductSpec.a99c5ada.css"
   ],
   "src/components/app/ProductSpec.vue?vue&type=style&index=1&lang.css": [
-    "/assets/ProductSpec.c1b519ab.js",
-    "/assets/ProductSpec.5f589c06.css"
+    "/assets/ProductSpec.0a2c75b9.js",
+    "/assets/ProductSpec.a99c5ada.css"
   ],
   "src/components/app/ProductSpec.vue": [
-    "/assets/ProductSpec.c1b519ab.js",
-    "/assets/ProductSpec.5f589c06.css"
+    "/assets/ProductSpec.0a2c75b9.js",
+    "/assets/ProductSpec.a99c5ada.css"
   ],
   "src/pages/en/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.0fbf6afc.js",
-    "/assets/index.026e63e1.css"
+    "/assets/index.84385afa.js",
+    "/assets/index.10bed1ba.css"
   ],
   "src/pages/en/index.vue": [
-    "/assets/index.0fbf6afc.js",
-    "/assets/index.026e63e1.css"
+    "/assets/index.84385afa.js",
+    "/assets/index.10bed1ba.css"
   ],
   "src/pages/engine/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.5682295c.js",
-    "/assets/index.b60e2e7a.css"
+    "/assets/index.ab1e82b6.js",
+    "/assets/index.1af94041.css"
   ],
   "src/pages/engine/index.vue?vue&type=style&index=1&scoped=true&lang.css": [
-    "/assets/index.5682295c.js",
-    "/assets/index.b60e2e7a.css"
+    "/assets/index.ab1e82b6.js",
+    "/assets/index.1af94041.css"
   ],
   "src/pages/engine/index.vue": [
-    "/assets/index.5682295c.js",
-    "/assets/index.b60e2e7a.css"
+    "/assets/index.ab1e82b6.js",
+    "/assets/index.1af94041.css"
   ],
   "src/pages/support/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.9f72dec9.js",
-    "/assets/index.67a827ae.css"
+    "/assets/index.89e3092a.js",
+    "/assets/index.bad84d11.css"
   ],
   "src/pages/support/index.vue": [
-    "/assets/index.9f72dec9.js",
-    "/assets/index.67a827ae.css"
+    "/assets/index.89e3092a.js",
+    "/assets/index.bad84d11.css"
   ],
   "src/components/app/support/Notice.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
   "src/components/app/support/Notice.vue": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
   "src/components/app/support/Inquiry.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
   "src/components/app/support/Inquiry.vue": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
-  "../../image/icon/ico_white_cs.webp": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+  "../../../../../image/icon/ico_white_cs.webp": [
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
-  "../../image/icon/ico_white_map.webp": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+  "../../../../../image/icon/ico_white_map.webp": [
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
-  "../../image/icon/ico_white_mail.webp": [
-    "/assets/ico_white_mail.96bbe21b.js",
-    "/assets/ico_white_mail.77fbfccf.css"
+  "../../../../../image/icon/ico_white_mail.webp": [
+    "/assets/ico_white_mail.f34cf8c7.js",
+    "/assets/ico_white_mail.7b094d20.css"
   ],
   "src/pages/en/back-office/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.732f76cc.js",
-    "/assets/index.474b4893.css"
+    "/assets/index.b1c30827.js",
+    "/assets/index.3137548a.css"
   ],
   "src/pages/en/back-office/index.vue": [
-    "/assets/index.732f76cc.js",
-    "/assets/index.474b4893.css"
+    "/assets/index.b1c30827.js",
+    "/assets/index.3137548a.css"
   ],
   "src/pages/en/engine/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.e71ebdf2.js",
-    "/assets/index.0e80e2b5.css"
+    "/assets/index.6c921d7a.js",
+    "/assets/index.93f3c4ab.css"
   ],
   "src/pages/en/engine/index.vue?vue&type=style&index=1&scoped=true&lang.css": [
-    "/assets/index.e71ebdf2.js",
-    "/assets/index.0e80e2b5.css"
+    "/assets/index.6c921d7a.js",
+    "/assets/index.93f3c4ab.css"
   ],
   "src/pages/en/engine/index.vue": [
-    "/assets/index.e71ebdf2.js",
-    "/assets/index.0e80e2b5.css"
+    "/assets/index.6c921d7a.js",
+    "/assets/index.93f3c4ab.css"
   ],
   "src/pages/en/support/index.vue?vue&type=style&index=0&scoped=true&lang.css": [
-    "/assets/index.57c63b2e.js",
-    "/assets/index.745beb02.css"
+    "/assets/index.fa9b5ab3.js",
+    "/assets/index.90e90fc2.css"
   ],
   "src/pages/en/support/index.vue": [
-    "/assets/index.57c63b2e.js",
-    "/assets/index.745beb02.css"
+    "/assets/index.fa9b5ab3.js",
+    "/assets/index.90e90fc2.css"
   ]
 }
