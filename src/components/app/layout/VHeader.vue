@@ -52,12 +52,13 @@ const navigationLinks = computed(() => {
 
 function changeLanguage(lang: 'ko' | 'en') {
   const pathMap: Record<string, { ko: string; en: string }> = {
-    '/': { ko: '/', en: '/en/' },
+    '/': { ko: '/', en: '/en' },
     '/engine': { ko: '/engine', en: '/en/engine' },
     '/back-office': { ko: '/back-office', en: '/en/back-office' },
     '/support': { ko: '/support', en: '/en/support' },
 
-    '/en/': { ko: '/', en: '/en/' },
+    '/en': { ko: '/', en: '/en' },
+    '/en/': { ko: '/', en: '/en' },
     '/en/engine': { ko: '/engine', en: '/en/engine' },
     '/en/back-office': { ko: '/back-office', en: '/en/back-office' },
     '/en/support': { ko: '/support', en: '/en/support' },
@@ -92,7 +93,7 @@ function turnVisibleMenuModal() {
         class="text-xs md:text-xl py-0.75em md:py-5 bg-white transition-padding duration-700 w-full right-0 z-20 space-y-none shadow-md md:flex-row fixed">
       <div class="default-container flex flex-row items-center justify-between px-1em md:px-7.5">
         <div class="py-2">
-          <RouterLink :to="isEnglish ? '/en/' : '/'">
+          <RouterLink :to="isEnglish ? '/en' : '/'">
   <img src="/image/logo/ci.png"
        srcset=""
        width="147"

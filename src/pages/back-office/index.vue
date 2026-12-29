@@ -1,18 +1,26 @@
 
 <script setup lang="ts">
+import { pageSchema } from '~/utils/structuredData'
 import {IProductSpec} from "~/types";
 
+const pageTitle = '여행사 ERP · 백오피스 · 업무 자동화 | 쉐어밸류'
+
+const pageDescription = '여행사 ERP 및 백오피스 솔루션으로 고객, 예약·판매, 상품·인벤토리, 공급사, 전세기·단체항공, 결제 및 BSP 정산을 통합 관리합니다. 반복 업무 자동화를 지원하며 AI 기반 여행사 운영 업무 자동화로 확장하고 있습니다.'
+
+const schema = pageSchema('back-office', 'ko', pageDescription)
+
 useHead({
-  title: '백오피스 | 여행사 통합 운영·관리 시스템 | 쉐어밸류',
+  script: [schema.script],
+  title: pageTitle,
 
   meta: [
     {
       name: 'description',
-      content: '예약, 고객, 여행상품, 공급사, 결제와 정산까지 여행사 운영에 필요한 업무를 하나의 시스템에서 관리합니다. 반복 업무 자동화와 AI 기반 운영 자동화로 확장 가능한 쉐어밸류 백오피스입니다.'
+      content: pageDescription
     },
     {
       property: 'og:title',
-      content: '백오피스 | 여행사 통합 운영·관리 시스템 | 쉐어밸류'
+      content: pageTitle
     },
     {
       property: 'og:type',
@@ -28,7 +36,7 @@ useHead({
     },
     {
       property: 'og:description',
-      content: '예약, 고객, 여행상품, 공급사, 결제와 정산까지 여행사 운영에 필요한 업무를 하나의 시스템에서 통합 관리합니다.'
+      content: pageDescription
     },
     {
       name: 'twitter:card',
@@ -36,7 +44,7 @@ useHead({
     },
     {
       name: 'twitter:title',
-      content: '백오피스 | 여행사 통합 운영·관리 시스템 | 쉐어밸류'
+      content: pageTitle
     },
     {
       name: 'twitter:url',
@@ -48,14 +56,14 @@ useHead({
     },
     {
       name: 'twitter:description',
-      content: '예약, 고객, 여행상품, 공급사, 결제와 정산까지 여행사 운영에 필요한 업무를 하나의 시스템에서 통합 관리합니다.'
+      content: pageDescription
     }
   ],
 
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.sharevaluecorp.com/back-office'
+      href: schema.url
     },
     {
       rel: 'alternate',
@@ -160,17 +168,16 @@ const backOfficeSpecList: Array<IProductSpec> = [
 </script>
 
 <template>
- <!-- ONLY VISIBLE ABOVE 768px-->
-<div class="section-1 use-full-bg-image hidden md:block">
+<div class="section-1 use-full-bg-image">
   <div class="px-5 default-container">
-    <div class="title">
-      <div>여행 비즈니스</div>
-      <div>운영을 하나로</div>
-    </div>
+    <h1 class="title">
+      <span class="block">여행사 ERP</span>
+      <span class="block">통합 백오피스</span>
+    </h1>
 
     <div class="description">
       <div>
-        예약부터 고객, 상품, 공급사, 결제와 정산까지
+        예약·고객·상품·공급사 관리부터 결제·정산까지
       </div>
       <div>
         여행사의 복잡한 운영 업무를 하나의 플랫폼에서 관리합니다.
@@ -178,30 +185,14 @@ const backOfficeSpecList: Array<IProductSpec> = [
     </div>
   </div>
 </div>
-  <!-- ONLY VISIBLE UNDER 768px-->
-<div class="mobile-section-1 use-full-bg-image md:hidden">
-  <div class="px-5 default-container">
-
-    <div class="title">
-      <div>여행 비즈니스</div>
-      <div>운영을 하나로</div>
-    </div>
-
-    <div class="description">
-      <div>예약부터 고객, 상품, 공급사, 결제와 정산까지</div>
-      <div>여행사의 복잡한 운영 업무를 하나의 플랫폼에서 관리합니다.</div>
-    </div>
-
-  </div>
-</div>
   <!-- Section 2 -->
 <div class="py-11 bg-secondary-500 c-white md:py-8 section-2">
   <div class="px-5 text-center md:px-25 lg:px-15 default-container">
-    <div class="title">
+    <h2 class="title">
       <span class="inline-block">
         언제 어디서나&nbsp;&nbsp;·&nbsp;&nbsp;누구나 쉽게&nbsp;&nbsp;·&nbsp;&nbsp;반복 업무는 자동으로&nbsp;&nbsp;·&nbsp;&nbsp;비즈니스는 한눈에
       </span>
-    </div>
+    </h2>
   </div>
 </div>
   <div class="bg-white py-16.5 md:px-10 lg:px-5 lg:py-37.5">
@@ -270,7 +261,7 @@ const backOfficeSpecList: Array<IProductSpec> = [
 Section 4: Price Table 숨김 끝 --> 
   <div class="back-office-faq">
     <div class="default-container">
-      <div class="support-title mb-8 md:mb-17.5">자주하는 질문</div>
+      <h2 class="support-title mb-8 md:mb-17.5">자주하는 질문</h2>
       <Faq faq-type="SBM"/>
     </div>
   </div>
@@ -279,8 +270,7 @@ Section 4: Price Table 숨김 끝 -->
 
 <style scoped>
 
-.section-1,
-.mobile-section-1 {
+.section-1 {
   @apply c-white;
 
   background-color: #154999;
@@ -293,8 +283,7 @@ Section 4: Price Table 숨김 끝 -->
   background-image: url(/image/common/backoffice.webp);
 }
 
-.section-1 .title,
-.mobile-section-1 .title {
+.section-1 .title {
   font-family: Raleway;
   position: absolute;
   font-weight: 800;
@@ -305,8 +294,7 @@ Section 4: Price Table 숨김 끝 -->
   -o-animation: fadein 1s; /* Opera */
 }
 
-.section-1 .description,
-.mobile-section-1 .description {
+.section-1 .description {
   position: absolute;
   letter-spacing: -0.45px;
   text-align: left;
@@ -316,19 +304,10 @@ Section 4: Price Table 숨김 끝 -->
   -webkit-animation: fadein 2.5s; /* Safari and Chrome */
   -o-animation: fadein 2.5s; /* Opera */
 }
-.mobile-section-1 .title,
-.mobile-section-1 .description {
-  left: 0;
-  width: 100%;
-  text-align: center;
+.section-1 .description .sub-description {
 }
 
-.section-1 .description .sub-description,
-.mobile-section-1 .description .sub-description {
-}
-
-.section-1 .description b,
-.mobile-section-1 .description b {
+.section-1 .description b {
   font-weight: 800;
 }
 
@@ -349,26 +328,36 @@ Section 4: Price Table 숨김 끝 -->
   letter-spacing: -0.4px;
 }
 
-.mobile-section-1 {
-  height: calc(100vh - 65px);
-  background-image: url(/image/common/backoffice_mobile.webp);
-}
+@media (max-width: 767.98px) {
+  .section-1 .title,
+  .section-1 .description {
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
 
-.mobile-section-1 .title {
-  @apply text-5xl;
-  top: calc(30.3% - 144px);
-}
+  .section-1 {
+    height: calc(100vh - 65px);
+    background-image: url(/image/common/backoffice_mobile.webp);
+  }
 
-.mobile-section-1 .description {
-  top: calc(44% - 65px);
-  font-size: 16px;
-  line-height: 24px;
-}
+  .section-1 .title {
+    font-size: min(48px, 13vw);
+    line-height: 1;
+    top: calc(30.3% - 144px);
+  }
 
-.mobile-section-1 .description .sub-description {
-  @apply mt-6;
+  .section-1 .description {
+    top: calc(44% - 65px);
+    font-size: 16px;
+    line-height: 24px;
+  }
 
-  font-size: 12px;
+  .section-1 .description .sub-description {
+    @apply mt-6;
+
+    font-size: 12px;
+  }
 }
 
 .section-2 .title {
